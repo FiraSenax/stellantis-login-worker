@@ -15,7 +15,7 @@ This project lets users of the [Stellantis Vehicles HACS integration](https://gi
 
 The default configuration does not publish a host port. Your email and password are submitted to your local worker, which contacts Stellantis. We do not operate a shared login server. Vehicle data and token renewal still require Stellantis services.
 
-[Website auf Deutsch](https://firasenax.github.io/stellantis-login-worker/de.html) · [Website in English](https://firasenax.github.io/stellantis-login-worker/)
+[Projektübersicht auf frank.cloud (EN)](https://frank.cloud/projects/stellantis-login-worker) · [Installation auf Deutsch](https://firasenax.github.io/stellantis-login-worker/de.html) · [Installation in English](https://firasenax.github.io/stellantis-login-worker/)
 
 See [add-on documentation](stellantis_login_worker/DOCS.md) for troubleshooting and [dependency maintenance](docs/DEPENDENCIES.md) for updates. [Architecture](docs/ARCHITECTURE.md), [validation](docs/TESTING.md), [release process](docs/RELEASING.md) and [contribution guidance](CONTRIBUTING.md) describe the maintenance workflow.
 
